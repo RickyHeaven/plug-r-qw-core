@@ -155,6 +155,30 @@ zIndex: number;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
 declare const __VLS_component_10: DefineComponent<__VLS_Props_24, {
+resetForm: typeof resetForm_3;
+refreshFormDom: typeof refreshFormDom_3;
+reRenderForm: typeof reRenderForm_3;
+setItemToValGroup: typeof setItemToValGroup_3;
+updateValGroup: typeof updateValGroup_3;
+updateFormDataT: typeof updateFormDataT_3;
+validate: typeof validate_3;
+reValidate: typeof reValidate_3;
+changeLoading: typeof changeLoading_3;
+getValGroup: typeof getValGroup_3;
+submit: typeof submit_3;
+}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+"on-search": (...args: any[]) => void;
+}, string, PublicProps, Readonly<__VLS_Props_24> & Readonly<{
+"onOn-search"?: ((...args: any[]) => any) | undefined;
+}>, {
+labelWidth: number;
+itemWidth: number;
+formData: Array<FormItem | FormItem[]>;
+showInlineOkBt: boolean;
+showInlineClearBt: boolean;
+}, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
+
+declare const __VLS_component_11: DefineComponent<__VLS_Props_25, {
 resetForm: typeof resetForm_4;
 refreshFormDom: typeof refreshFormDom_4;
 reRenderForm: typeof reRenderForm_4;
@@ -171,7 +195,7 @@ close: typeof close_4;
 }, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-open": (...args: any[]) => void;
 "on-close": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_24> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_25> & Readonly<{
 "onOn-open"?: ((...args: any[]) => any) | undefined;
 "onOn-close"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -184,7 +208,7 @@ hideCancelBt: boolean;
 hideFooter: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-declare const __VLS_component_11: DefineComponent<__VLS_Props_29, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, string, PublicProps, Readonly<__VLS_Props_29> & Readonly<{}>, {
+declare const __VLS_component_12: DefineComponent<__VLS_Props_30, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, string, PublicProps, Readonly<__VLS_Props_30> & Readonly<{}>, {
 height: number | string;
 width: number | string;
 inline: boolean;
@@ -203,26 +227,59 @@ borderColor: string;
 disabled: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-declare const __VLS_component_3: DefineComponent<__VLS_PublicProps, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+declare const __VLS_component_3: DefineComponent<__VLS_Props_3, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+"menu-click": (...args: any[]) => void;
+"msg-click": (...args: any[]) => void;
+"download-click": (...args: any[]) => void;
+"quick-entry-click": (...args: any[]) => void;
+logout: (...args: any[]) => void;
+"lang-change": (...args: any[]) => void;
+}, string, PublicProps, Readonly<__VLS_Props_3> & Readonly<{
+"onMenu-click"?: ((...args: any[]) => any) | undefined;
+"onMsg-click"?: ((...args: any[]) => any) | undefined;
+"onDownload-click"?: ((...args: any[]) => any) | undefined;
+"onQuick-entry-click"?: ((...args: any[]) => any) | undefined;
+onLogout?: ((...args: any[]) => any) | undefined;
+"onLang-change"?: ((...args: any[]) => any) | undefined;
+}>, {
+menu: MenuItemR[];
+systemName: string;
+user: UserInfoR;
+height: number | string;
+bgColor: string;
+textColor: string;
+showUser: boolean;
+showLang: boolean;
+showMsg: boolean;
+msgDot: boolean;
+showDownload: boolean;
+quickEntries: QuickEntryR[];
+defaultAvatar: string;
+localeLabels: Record<string, string>;
+iconfontClass: string;
+iconfontPrefix: string;
+}, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
+
+declare const __VLS_component_4: DefineComponent<__VLS_PublicProps, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "update:modelValue": (value: boolean) => any;
 }, string, PublicProps, Readonly<__VLS_PublicProps> & Readonly<{
 "onUpdate:modelValue"?: ((value: boolean) => any) | undefined;
 }>, {}, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-declare const __VLS_component_4: DefineComponent<__VLS_Props_8, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+declare const __VLS_component_5: DefineComponent<__VLS_Props_9, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_8> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_9> & Readonly<{
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
 bg: string;
 modelValue: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-declare const __VLS_component_5: DefineComponent<__VLS_Props_9, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+declare const __VLS_component_6: DefineComponent<__VLS_Props_10, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "update:modelValue": (...args: any[]) => void;
 "on-toggle": (...args: any[]) => void;
 "on-search": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_9> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_10> & Readonly<{
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 "onOn-toggle"?: ((...args: any[]) => any) | undefined;
 "onOn-search"?: ((...args: any[]) => any) | undefined;
@@ -236,7 +293,7 @@ width: string | number;
 btnColor: string;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-declare const __VLS_component_6: DefineComponent<__VLS_Props_11, {
+declare const __VLS_component_7: DefineComponent<__VLS_Props_12, {
 dataS: globalThis.WritableComputedRef<(Record<string, any> & {
 btKey: string;
 btChecked: boolean;
@@ -254,7 +311,7 @@ getDataAndClickRow: typeof getDataAndClickRow;
 }, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-selection-change": (...args: any[]) => void;
 "on-data-change": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_11> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_12> & Readonly<{
 "onOn-selection-change"?: ((...args: any[]) => any) | undefined;
 "onOn-data-change"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -288,7 +345,7 @@ pageComponentSize: "small" | "default";
 noElevator: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-declare const __VLS_component_7: DefineComponent<__VLS_Props_21, {
+declare const __VLS_component_8: DefineComponent<__VLS_Props_22, {
 resetForm: typeof resetForm;
 refreshFormDom: typeof refreshFormDom;
 reRenderForm: typeof reRenderForm;
@@ -306,7 +363,7 @@ submit: typeof submit;
 "on-reset": (...args: any[]) => void;
 "on-re-render": (...args: any[]) => void;
 "on-submit": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_21> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_22> & Readonly<{
 "onOn-item-change"?: ((...args: any[]) => any) | undefined;
 "onOn-options-request-back"?: ((...args: any[]) => any) | undefined;
 "onOn-reset"?: ((...args: any[]) => any) | undefined;
@@ -329,7 +386,7 @@ btnLoading: boolean;
 teamClass: string;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-declare const __VLS_component_8: DefineComponent<__VLS_Props_22, {
+declare const __VLS_component_9: DefineComponent<__VLS_Props_23, {
 resetForm: typeof resetForm_2;
 refreshFormDom: typeof refreshFormDom_2;
 reRenderForm: typeof reRenderForm_2;
@@ -344,7 +401,7 @@ submit: typeof submit_2;
 close: typeof close_3;
 }, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-cancel": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_22> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_23> & Readonly<{
 "onOn-cancel"?: ((...args: any[]) => any) | undefined;
 }>, {
 disabled: boolean;
@@ -358,30 +415,6 @@ showOkBt: boolean;
 showCancelBt: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-declare const __VLS_component_9: DefineComponent<__VLS_Props_23, {
-resetForm: typeof resetForm_3;
-refreshFormDom: typeof refreshFormDom_3;
-reRenderForm: typeof reRenderForm_3;
-setItemToValGroup: typeof setItemToValGroup_3;
-updateValGroup: typeof updateValGroup_3;
-updateFormDataT: typeof updateFormDataT_3;
-validate: typeof validate_3;
-reValidate: typeof reValidate_3;
-changeLoading: typeof changeLoading_3;
-getValGroup: typeof getValGroup_3;
-submit: typeof submit_3;
-}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-"on-search": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_23> & Readonly<{
-"onOn-search"?: ((...args: any[]) => any) | undefined;
-}>, {
-labelWidth: number;
-itemWidth: number;
-formData: Array<FormItem | FormItem[]>;
-showInlineOkBt: boolean;
-showInlineClearBt: boolean;
-}, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
-
 declare type __VLS_Props = {
     title?: string;
     headerColor?: string;
@@ -391,6 +424,18 @@ declare type __VLS_Props = {
 };
 
 declare type __VLS_Props_10 = {
+    modelValue: string;
+    open: boolean;
+    placeholder?: string;
+    showBtn?: boolean;
+    fixed?: boolean;
+    width?: string | number;
+    right?: string | number;
+    top?: string | number;
+    btnColor?: string;
+};
+
+declare type __VLS_Props_11 = {
     modelValue?: any[];
     sKey: string;
     width?: string;
@@ -402,7 +447,7 @@ declare type __VLS_Props_10 = {
     eventsEnabled?: boolean;
 };
 
-declare type __VLS_Props_11 = {
+declare type __VLS_Props_12 = {
     url?: string;
     method?: 'get' | 'post';
     searchData?: Record<string, any>;
@@ -438,7 +483,7 @@ declare type __VLS_Props_11 = {
     noElevator?: boolean;
 };
 
-declare type __VLS_Props_12 = {
+declare type __VLS_Props_13 = {
     modelValue?: number;
     total?: number;
     pageSize?: number;
@@ -450,7 +495,7 @@ declare type __VLS_Props_12 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_13 = {
+declare type __VLS_Props_14 = {
     modelValue?: Record<string, any>;
     labelWidth?: number;
     labelTextAlign?: 'left' | 'center' | 'right';
@@ -461,7 +506,7 @@ declare type __VLS_Props_13 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_14 = {
+declare type __VLS_Props_15 = {
     modelValue?: Record<string, any>;
     width?: string | number;
     height?: string | number;
@@ -471,7 +516,7 @@ declare type __VLS_Props_14 = {
     inputInMap?: boolean;
 };
 
-declare type __VLS_Props_15 = {
+declare type __VLS_Props_16 = {
     modelValue?: any[] | number | string;
     url?: string;
     optionVal?: string;
@@ -485,7 +530,7 @@ declare type __VLS_Props_15 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_16 = {
+declare type __VLS_Props_17 = {
     modelValue?: string | number | any[] | null;
     level?: 0 | 1 | 2 | '0' | '1' | '2';
     disabled?: boolean;
@@ -495,7 +540,7 @@ declare type __VLS_Props_16 = {
     placeholder?: string;
 };
 
-declare type __VLS_Props_17 = {
+declare type __VLS_Props_18 = {
     modelValue?: number | string | File | any[];
     url?: string;
     data?: Record<string, any>;
@@ -510,22 +555,12 @@ declare type __VLS_Props_17 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_18 = {
+declare type __VLS_Props_19 = {
     modelValue?: string[];
     placement?: 'top' | 'top-start' | 'top-end' | 'bottom' | 'bottom-start' | 'bottom-end' | 'left' | 'left-start' | 'left-end' | 'right' | 'right-start' | 'right-end';
     placeholder?: string;
     options1?: Record<string, any>;
     options2?: Record<string, any>;
-    disabled?: boolean;
-};
-
-declare type __VLS_Props_19 = {
-    modelValue?: string | any[] | Date;
-    type?: 'date' | 'daterange' | 'datetime' | 'datetimerange' | 'year' | 'month';
-    options?: Record<string, any>;
-    placement?: 'top' | 'top-start' | 'top-end' | 'bottom' | 'bottom-start' | 'bottom-end' | 'left' | 'left-start' | 'left-end' | 'right' | 'right-start' | 'right-end';
-    placeholder?: string;
-    clearable?: boolean;
     disabled?: boolean;
 };
 
@@ -539,6 +574,16 @@ declare type __VLS_Props_2 = {
 };
 
 declare type __VLS_Props_20 = {
+    modelValue?: string | any[] | Date;
+    type?: 'date' | 'daterange' | 'datetime' | 'datetimerange' | 'year' | 'month';
+    options?: Record<string, any>;
+    placement?: 'top' | 'top-start' | 'top-end' | 'bottom' | 'bottom-start' | 'bottom-end' | 'left' | 'left-start' | 'left-end' | 'right' | 'right-start' | 'right-end';
+    placeholder?: string;
+    clearable?: boolean;
+    disabled?: boolean;
+};
+
+declare type __VLS_Props_21 = {
     modelValue?: string;
     toolbarConfig?: Record<string, any>;
     editorConfig?: Record<string, any>;
@@ -550,7 +595,7 @@ declare type __VLS_Props_20 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_21 = {
+declare type __VLS_Props_22 = {
     formData?: Array<FormItem | FormItem[]>;
     formRules?: Record<string, any>;
     showMessage?: boolean;
@@ -570,7 +615,7 @@ declare type __VLS_Props_21 = {
     teamClass?: string;
 };
 
-declare type __VLS_Props_22 = {
+declare type __VLS_Props_23 = {
     formData?: Array<FormItem | FormItem[]>;
     width?: string;
     labelWidth?: number;
@@ -584,7 +629,7 @@ declare type __VLS_Props_22 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_23 = {
+declare type __VLS_Props_24 = {
     formData?: Array<FormItem | FormItem[]>;
     labelWidth?: number;
     itemWidth?: number;
@@ -592,7 +637,7 @@ declare type __VLS_Props_23 = {
     showInlineClearBt?: boolean;
 };
 
-declare type __VLS_Props_24 = {
+declare type __VLS_Props_25 = {
     title?: string;
     formData?: Array<FormItem | FormItem[]>;
     width?: number | string;
@@ -605,7 +650,7 @@ declare type __VLS_Props_24 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_25 = {
+declare type __VLS_Props_26 = {
     modelValue?: any[];
     data?: any[];
     expandAll?: boolean;
@@ -616,7 +661,7 @@ declare type __VLS_Props_25 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_26 = {
+declare type __VLS_Props_27 = {
     titleLeft?: string;
     titleRight?: string;
     formDataLeft?: any[];
@@ -649,7 +694,7 @@ declare type __VLS_Props_26 = {
     rightSearchDataFilter?: (d: any) => any;
 };
 
-declare type __VLS_Props_27 = {
+declare type __VLS_Props_28 = {
     modelValue?: any[];
     data?: TreeNode[];
     firstTitle?: string;
@@ -660,7 +705,7 @@ declare type __VLS_Props_27 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_28 = {
+declare type __VLS_Props_29 = {
     modelValue?: any[];
     data?: TreeNode[];
     firstTitle?: string;
@@ -672,7 +717,27 @@ declare type __VLS_Props_28 = {
     disabled?: boolean;
 };
 
-declare type __VLS_Props_29 = {
+declare type __VLS_Props_3 = {
+    systemName?: string;
+    menu?: MenuItemR[];
+    activeIndex?: number;
+    user?: UserInfoR;
+    height?: number | string;
+    bgColor?: string;
+    textColor?: string;
+    showUser?: boolean;
+    showLang?: boolean;
+    showMsg?: boolean;
+    msgDot?: boolean;
+    showDownload?: boolean;
+    quickEntries?: QuickEntryR[];
+    defaultAvatar?: string;
+    localeLabels?: Record<string, string>;
+    iconfontClass?: string;
+    iconfontPrefix?: string;
+};
+
+declare type __VLS_Props_30 = {
     title?: string;
     fitToContent?: boolean;
     width?: number | string;
@@ -680,15 +745,7 @@ declare type __VLS_Props_29 = {
     inline?: boolean;
 };
 
-declare type __VLS_Props_3 = {
-    name: string;
-    icon?: string;
-    size?: number;
-    disabled?: boolean;
-    has?: string;
-};
-
-declare type __VLS_Props_30 = {
+declare type __VLS_Props_31 = {
     modelValue?: string | number | any[];
     url: string;
     searchData?: Record<string, any>;
@@ -704,16 +761,26 @@ declare type __VLS_Props_30 = {
 };
 
 declare type __VLS_Props_4 = {
-    data?: any[];
-    light?: boolean;
+    name: string;
+    icon?: string;
+    size?: number;
+    disabled?: boolean;
+    has?: string;
 };
 
 declare type __VLS_Props_5 = {
     data?: any[];
     light?: boolean;
+    iconfontClass?: string;
 };
 
 declare type __VLS_Props_6 = {
+    data?: any[];
+    light?: boolean;
+    iconfontClass?: string;
+};
+
+declare type __VLS_Props_7 = {
     icon?: string;
     title?: string;
     has?: string;
@@ -721,28 +788,16 @@ declare type __VLS_Props_6 = {
     size?: number;
 };
 
-declare type __VLS_Props_7 = {
-    bg?: string;
-};
-
 declare type __VLS_Props_8 = {
-    modelValue?: boolean;
     bg?: string;
 };
 
 declare type __VLS_Props_9 = {
-    modelValue: string;
-    open: boolean;
-    placeholder?: string;
-    showBtn?: boolean;
-    fixed?: boolean;
-    width?: string | number;
-    right?: string | number;
-    top?: string | number;
-    btnColor?: string;
+    modelValue?: boolean;
+    bg?: string;
 };
 
-declare type __VLS_PublicProps = __VLS_Props_7 & {
+declare type __VLS_PublicProps = __VLS_Props_8 & {
     modelValue?: boolean;
 };
 
@@ -751,10 +806,14 @@ declare type __VLS_Slots = {} & {
 };
 
 declare type __VLS_Slots_10 = {} & {
-    [K in NonNullable<typeof __VLS_20>]?: (props: typeof __VLS_21) => any;
+    [K in NonNullable<typeof __VLS_11>]?: (props: typeof __VLS_12) => any;
 };
 
 declare type __VLS_Slots_11 = {} & {
+    [K in NonNullable<typeof __VLS_20>]?: (props: typeof __VLS_21) => any;
+};
+
+declare type __VLS_Slots_12 = {} & {
     bts?: (props: typeof __VLS_1) => any;
 } & {
     default?: (props: typeof __VLS_3) => any;
@@ -767,7 +826,13 @@ declare type __VLS_Slots_2 = {} & {
 };
 
 declare type __VLS_Slots_3 = {} & {
-    default?: (props: typeof __VLS_1) => any;
+    background?: (props: typeof __VLS_1) => any;
+} & {
+    logo?: (props: typeof __VLS_3) => any;
+} & {
+    tools?: (props: typeof __VLS_25) => any;
+} & {
+    userMenu?: (props: typeof __VLS_39) => any;
 };
 
 declare type __VLS_Slots_4 = {} & {
@@ -779,6 +844,10 @@ declare type __VLS_Slots_5 = {} & {
 };
 
 declare type __VLS_Slots_6 = {} & {
+    default?: (props: typeof __VLS_1) => any;
+};
+
+declare type __VLS_Slots_7 = {} & {
     tableSetting?: (props: typeof __VLS_1) => any;
 } & {
     topMsg?: (props: typeof __VLS_3) => any;
@@ -786,14 +855,10 @@ declare type __VLS_Slots_6 = {} & {
     topBtnGroup?: (props: typeof __VLS_5) => any;
 };
 
-declare type __VLS_Slots_7 = {} & {
+declare type __VLS_Slots_8 = {} & {
     [K in NonNullable<typeof __VLS_24>]?: (props: typeof __VLS_25) => any;
 } & {
     [K in NonNullable<typeof __VLS_40>]?: (props: typeof __VLS_41) => any;
-};
-
-declare type __VLS_Slots_8 = {} & {
-    [K in NonNullable<typeof __VLS_11>]?: (props: typeof __VLS_12) => any;
 };
 
 declare type __VLS_Slots_9 = {} & {
@@ -813,6 +878,12 @@ declare type __VLS_WithSlots_10<T, S> = T & {
 };
 
 declare type __VLS_WithSlots_11<T, S> = T & {
+    new (): {
+        $slots: S;
+    };
+};
+
+declare type __VLS_WithSlots_12<T, S> = T & {
     new (): {
         $slots: S;
     };
@@ -868,10 +939,10 @@ declare type __VLS_WithSlots_9<T, S> = T & {
 
 declare function addRow(row: Record<string, any>): void;
 
-export declare const AlCascaderMC: DefineComponent<__VLS_Props_16, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const AlCascaderMC: DefineComponent<__VLS_Props_17, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "update:modelValue": (...args: any[]) => void;
 "on-name-change": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_16> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_17> & Readonly<{
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 "onOn-name-change"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -882,25 +953,25 @@ level: 0 | 1 | 2 | "0" | "1" | "2";
 separator: string;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-export declare const AsyncCascader: DefineComponent<__VLS_Props_15, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const AsyncCascader: DefineComponent<__VLS_Props_16, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "update:modelValue": (...args: any[]) => void;
 "on-label-change": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_15> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_16> & Readonly<{
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 "onOn-label-change"?: ((...args: any[]) => any) | undefined;
 }>, {
 disabled: boolean;
 filterable: boolean;
 placeholder: string;
+url: string;
 onlyLastLabel: boolean;
 optionLabel: string;
 optionVal: string;
 separator: string;
-url: string;
 onlyLastVal: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-export declare const BtTablePage: __VLS_WithSlots_6<typeof __VLS_component_6, __VLS_Slots_6>;
+export declare const BtTablePage: __VLS_WithSlots_7<typeof __VLS_component_7, __VLS_Slots_7>;
 
 /**
  * @description 提示框
@@ -927,10 +998,10 @@ declare function changeLoading_3(val: any): void;
 
 declare function changeLoading_4(val: any): void;
 
-export declare const CheckboxGroupThreeClass: DefineComponent<__VLS_Props_28, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const CheckboxGroupThreeClass: DefineComponent<__VLS_Props_29, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_28> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_29> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -942,10 +1013,10 @@ collectVal: string | string[];
 leaf: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-export declare const CheckboxGroupTwoClass: DefineComponent<__VLS_Props_27, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const CheckboxGroupTwoClass: DefineComponent<__VLS_Props_28, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_27> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_28> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -956,10 +1027,10 @@ collectVal: string | string[];
 leaf: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
-export declare const CheckboxTree: DefineComponent<__VLS_Props_25, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const CheckboxTree: DefineComponent<__VLS_Props_26, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_25> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_26> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -1009,9 +1080,9 @@ declare type Collection = PlainObject | PlainObject[];
  */
 export declare function dataFilterOrToUrl(data: PlainObject, toUrl?: boolean, keepEmptyVal?: boolean): string | PlainObject;
 
-declare const Date_2: DefineComponent<__VLS_Props_19, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+declare const Date_2: DefineComponent<__VLS_Props_20, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_19> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_20> & Readonly<{
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
 disabled: boolean;
@@ -1069,18 +1140,18 @@ export declare function downloadFileReaderFile(name: string, href: string): void
  */
 export declare function downloadFileWithSpin(url: string, data?: PlainObject, method?: string, filename?: string): Promise<void>;
 
-export declare const EditorPro: DefineComponent<__VLS_Props_20, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const EditorPro: DefineComponent<__VLS_Props_21, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_20> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_21> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
 disabled: boolean;
 mode: "default" | "simple";
 placeholder: string;
-editorConfig: Record<string, any>;
 height: string | number;
+editorConfig: Record<string, any>;
 toolbarConfig: Record<string, any>;
 modelValue: string;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
@@ -1144,7 +1215,7 @@ export declare const formDataHeadConfig: {
     };
 };
 
-export declare const FormGroup: __VLS_WithSlots_8<typeof __VLS_component_8, __VLS_Slots_8>;
+export declare const FormGroup: __VLS_WithSlots_9<typeof __VLS_component_9, __VLS_Slots_9>;
 
 declare interface FormItem {
     activeChange?: boolean;
@@ -1250,9 +1321,9 @@ declare interface FormItem {
     [x: string]: any;
 }
 
-export declare const FormModal: __VLS_WithSlots_10<typeof __VLS_component_10, __VLS_Slots_10>;
+export declare const FormModal: __VLS_WithSlots_11<typeof __VLS_component_11, __VLS_Slots_11>;
 
-export declare const FormR: __VLS_WithSlots_7<typeof __VLS_component_7, __VLS_Slots_7>;
+export declare const FormR: __VLS_WithSlots_8<typeof __VLS_component_8, __VLS_Slots_8>;
 
 export declare const FullPop: __VLS_WithSlots<typeof __VLS_component, __VLS_Slots>;
 
@@ -1324,6 +1395,8 @@ export declare function hasPermission(value: string): boolean;
 
 export declare const HeaderBt: __VLS_WithSlots_2<typeof __VLS_component_2, __VLS_Slots_2>;
 
+export declare const HeaderR: __VLS_WithSlots_3<typeof __VLS_component_3, __VLS_Slots_3>;
+
 export declare const Hello: DefineComponent<    {}, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, string, PublicProps, Readonly<{}> & Readonly<{}>, {}, {}, {}, {}, string, ComponentProvideOptions, true, {}, any>;
 
 export declare function htmlDecode(html: string): string | null;
@@ -1339,9 +1412,9 @@ export declare function htmlPrint(data: string): void;
 
 export declare const i18n: (initI18n: Record<keyof any, any>) => void;
 
-export declare const IconTxtBtn: DefineComponent<__VLS_Props_3, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const IconTxtBtn: DefineComponent<__VLS_Props_4, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 click: (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_3> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_4> & Readonly<{
 onClick?: ((...args: any[]) => any) | undefined;
 }>, {
 icon: string;
@@ -1352,10 +1425,10 @@ has: string;
 
 declare function init(router: any): void;
 
-export declare const InputMap: DefineComponent<__VLS_Props_14, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const InputMap: DefineComponent<__VLS_Props_15, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_14> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_15> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -1401,6 +1474,15 @@ export declare function isValidValue(val: any): boolean;
 
 export declare const locale: (l: Record<keyof any, any>) => void;
 
+export declare interface MenuItemR {
+    id?: string | number;
+    name?: string;
+    icon?: string;
+    iconType?: 'view' | 'iconfont';
+    path?: string;
+    [k: string]: any;
+}
+
 /**
  * 对话框
  * @param {object} options 对话框配置
@@ -1437,10 +1519,10 @@ export declare function messageBox(this: any, { height, width, title, content, o
     cancelBt?: boolean;
 }): void;
 
-export declare const MonthRange: DefineComponent<__VLS_Props_18, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const MonthRange: DefineComponent<__VLS_Props_19, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_18> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_19> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -1467,11 +1549,11 @@ declare interface Option_2 {
 
 export declare const Page404: DefineComponent<    {}, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, string, PublicProps, Readonly<{}> & Readonly<{}>, {}, {}, {}, {}, string, ComponentProvideOptions, true, {}, any>;
 
-export declare const PagePro: DefineComponent<__VLS_Props_12, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const PagePro: DefineComponent<__VLS_Props_13, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
 "on-page-size-change": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_12> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_13> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 "onOn-page-size-change"?: ((...args: any[]) => any) | undefined;
@@ -1525,6 +1607,14 @@ declare type PredicateFunc = (d: any) => boolean;
  */
 declare function print_2(columns: any[], data: any[] | string, title?: string, config?: Record<string, any>): void;
 
+export declare interface QuickEntryR {
+    title?: string;
+    icon?: string;
+    iconType?: 'view' | 'iconfont';
+    url?: string;
+    [k: string]: any;
+}
+
 declare function refreshFormDom(): Promise<unknown>;
 
 declare function refreshFormDom_2(): Promise<unknown>;
@@ -1575,12 +1665,12 @@ declare function reValidate_4(prop: any): void;
 
 declare function search(): void;
 
-export declare const SearchForm: __VLS_WithSlots_9<typeof __VLS_component_9, __VLS_Slots_9>;
+export declare const SearchForm: __VLS_WithSlots_10<typeof __VLS_component_10, __VLS_Slots_10>;
 
-export declare const SelectInput: DefineComponent<__VLS_Props_13, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const SelectInput: DefineComponent<__VLS_Props_14, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_13> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_14> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
@@ -1602,11 +1692,11 @@ selectOption: any[];
  */
 declare function selectRow(predicate: number | number[] | PredicateFunc): void;
 
-export declare const SelectScrollMore: DefineComponent<__VLS_Props_30, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const SelectScrollMore: DefineComponent<__VLS_Props_31, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 "update:modelValue": (...args: any[]) => void;
 "update-option-finish": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_30> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_31> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 "onUpdate-option-finish"?: ((...args: any[]) => any) | undefined;
@@ -1672,9 +1762,9 @@ declare function showHideMenu(display?: boolean): void;
 
 declare function showHideMenu_2(display?: boolean): void;
 
-export declare const ShowHidePanel: __VLS_WithSlots_3<typeof __VLS_component_3, __VLS_Slots_3>;
+export declare const ShowHidePanel: __VLS_WithSlots_4<typeof __VLS_component_4, __VLS_Slots_4>;
 
-export declare const ShowHidePanelB: __VLS_WithSlots_4<typeof __VLS_component_4, __VLS_Slots_4>;
+export declare const ShowHidePanelB: __VLS_WithSlots_5<typeof __VLS_component_5, __VLS_Slots_5>;
 
 /**
  * 查找dom元素所有兄弟
@@ -1682,24 +1772,26 @@ export declare const ShowHidePanelB: __VLS_WithSlots_4<typeof __VLS_component_4,
  */
 export declare function siblingElems(elem: ChildNode): any[];
 
-export declare const SideMenu: DefineComponent<__VLS_Props_4, {
+export declare const SideMenu: DefineComponent<__VLS_Props_5, {
 showHideMenu: typeof showHideMenu;
-}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-"on-change": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_4> & Readonly<{
-"onOn-change"?: ((...args: any[]) => any) | undefined;
-}>, {
-data: any[];
-}, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
-
-export declare const SideMenuPro: DefineComponent<__VLS_Props_5, {
-showHideMenu: typeof showHideMenu_2;
 }, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "on-change": (...args: any[]) => void;
 }, string, PublicProps, Readonly<__VLS_Props_5> & Readonly<{
 "onOn-change"?: ((...args: any[]) => any) | undefined;
 }>, {
 data: any[];
+iconfontClass: string;
+}, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
+
+export declare const SideMenuPro: DefineComponent<__VLS_Props_6, {
+showHideMenu: typeof showHideMenu_2;
+}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+"on-change": (...args: any[]) => void;
+}, string, PublicProps, Readonly<__VLS_Props_6> & Readonly<{
+"onOn-change"?: ((...args: any[]) => any) | undefined;
+}>, {
+data: any[];
+iconfontClass: string;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
 export declare function stopBubbling(e: any): void;
@@ -1747,9 +1839,9 @@ declare const TableColumnR: {
     disableShowSetting?: boolean;
 };
 
-export declare const TableIconBtn: DefineComponent<__VLS_Props_6, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const TableIconBtn: DefineComponent<__VLS_Props_7, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 click: (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_6> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_7> & Readonly<{
 onClick?: ((...args: any[]) => any) | undefined;
 }>, {
 icon: string;
@@ -1775,11 +1867,11 @@ export declare const tablePrint: {
     init: typeof init;
 };
 
-export declare const TableSearch: __VLS_WithSlots_5<typeof __VLS_component_5, __VLS_Slots_5>;
+export declare const TableSearch: __VLS_WithSlots_6<typeof __VLS_component_6, __VLS_Slots_6>;
 
-export declare const TableSetting: DefineComponent<__VLS_Props_10, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+export declare const TableSetting: DefineComponent<__VLS_Props_11, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
 "update:modelValue": (...args: any[]) => void;
-}, string, PublicProps, Readonly<__VLS_Props_10> & Readonly<{
+}, string, PublicProps, Readonly<__VLS_Props_11> & Readonly<{
 "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }>, {
 transfer: boolean;
@@ -1810,14 +1902,14 @@ export declare function toLine(name: string): string;
      [key: string]: any;
  }>;
 
- export declare const TransferBox: DefineComponent<__VLS_Props_26, {
+ export declare const TransferBox: DefineComponent<__VLS_Props_27, {
  reset: typeof reset;
  search: typeof search;
  }, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
  transferred: (...args: any[]) => void;
  "on-data-change-l": (...args: any[]) => void;
  "on-data-change-r": (...args: any[]) => void;
- }, string, PublicProps, Readonly<__VLS_Props_26> & Readonly<{
+ }, string, PublicProps, Readonly<__VLS_Props_27> & Readonly<{
  onTransferred?: ((...args: any[]) => any) | undefined;
  "onOn-data-change-l"?: ((...args: any[]) => any) | undefined;
  "onOn-data-change-r"?: ((...args: any[]) => any) | undefined;
@@ -1881,22 +1973,22 @@ export declare function toLine(name: string): string;
 
  declare function updateValGroup_4(data: Record<string, any>, notClearOthers: boolean): void;
 
- export declare const UploadGroup: DefineComponent<__VLS_Props_17, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+ export declare const UploadGroup: DefineComponent<__VLS_Props_18, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
  "on-change": (...args: any[]) => void;
  "update:modelValue": (...args: any[]) => void;
- }, string, PublicProps, Readonly<__VLS_Props_17> & Readonly<{
+ }, string, PublicProps, Readonly<__VLS_Props_18> & Readonly<{
  "onOn-change"?: ((...args: any[]) => any) | undefined;
  "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
  }>, {
  length: number;
  disabled: boolean;
  data: Record<string, any>;
+ url: string;
  format: string[];
  manualUpload: boolean;
  maxSize: number;
  multiple: boolean;
  showImg: boolean;
- url: string;
  withCredentials: boolean;
  modelValue: number | string | File | any[];
  showUploadList: boolean;
@@ -1924,6 +2016,13 @@ export declare function toLine(name: string): string;
      handleSearch: (callback: () => void) => void;
  };
 
+ export declare interface UserInfoR {
+     name?: string;
+     userName?: string;
+     avatar?: string;
+     [k: string]: any;
+ }
+
  declare function validate(): void;
 
  declare function validate_2(): void;
@@ -1932,6 +2031,6 @@ export declare function toLine(name: string): string;
 
  declare function validate_4(): void;
 
- export declare const WellCard: __VLS_WithSlots_11<typeof __VLS_component_11, __VLS_Slots_11>;
+ export declare const WellCard: __VLS_WithSlots_12<typeof __VLS_component_12, __VLS_Slots_12>;
 
  export { }

@@ -70,6 +70,9 @@ export default {
 		print: '打印',
 		close: '关闭',
 		help: '帮助',
+		language: '语言',
+		messages: '消息',
+		logout: '退出登录',
 		printGuide: {
 			1: '鼠标停留在表头列右边框，出现拖动图标，按下鼠标拖动可设置列宽。',
 			2: '点击“列表显示设置”，可选择需要打印的列，选择完需点击“确定”按钮。',

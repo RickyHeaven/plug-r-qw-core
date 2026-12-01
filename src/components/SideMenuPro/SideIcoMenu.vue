@@ -5,10 +5,15 @@
 	import SideMenuTwoLevel from './SideMenuTwoLevel.vue'
 
 	const router = useRouter()
-	const props = withDefaults(defineProps<{ data?: any[]; pathName?: string }>(), {
+	const props = withDefaults(defineProps<{ data?: any[]; pathName?: string; iconfontClass?: string }>(), {
 		data: () => [],
-		pathName: ''
+		pathName: '',
+		iconfontClass: 'iconfont'
 	})
+
+	function icoCls(item: any) {
+		return item?.icon ? props.iconfontClass + ' ' + item.icon : 'iconfont-r icon-r-menu-default'
+	}
 
 	const current = ref('')
 
@@ -48,13 +53,14 @@
 				@mouseleave="handleMouseleave($event)"
 			>
 				<div :class="getClass(item)" @click="handleClick($event, item)">
-					<Icon class="menuIcoM" :custom="'iconfont ' + (item.icon || 'icon-r-menu-default')" size="20" />
+					<Icon class="menuIcoM" :custom="icoCls(item)" size="20" />
 				</div>
 				<SideMenuTwoLevel
 					class="rightTwoMenu"
 					v-show="current === item?.path"
 					:data="[item]"
 					:pathName="props.pathName"
+					:iconfontClass="props.iconfontClass"
 					fromIcoMenu
 				/>
 			</li>

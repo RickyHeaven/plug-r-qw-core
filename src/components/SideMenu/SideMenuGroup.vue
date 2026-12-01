@@ -2,9 +2,10 @@
 	import { siblingElems } from '../../utils/globalFunc'
 
 	const router = useRouter()
-	const props = withDefaults(defineProps<{ data?: any[]; pathName?: string }>(), {
+	const props = withDefaults(defineProps<{ data?: any[]; pathName?: string; iconfontClass?: string }>(), {
 		data: () => [],
-		pathName: ''
+		pathName: '',
+		iconfontClass: 'iconfont'
 	})
 
 	function getClass(item: any) {
@@ -43,10 +44,15 @@
 					@click="handleClick($event, item)"
 					:style="{ paddingLeft: item.level * 20 + 'px' }"
 				>
-					<Icon class="menuIcoL" :custom="'iconfont ' + item.icon" v-if="item?.icon" />
+					<Icon class="menuIcoL" :custom="props.iconfontClass + ' ' + item.icon" v-if="item?.icon" />
 					<span>{{ item?.name || '-- no name --' }}</span>
 				</div>
-				<sideMenuGroup :data="item.children" v-if="item.children" :path-name="props.pathName" />
+				<sideMenuGroup
+					:data="item.children"
+					v-if="item.children"
+					:path-name="props.pathName"
+					:iconfontClass="props.iconfontClass"
+				/>
 			</li>
 		</template>
 	</ul>

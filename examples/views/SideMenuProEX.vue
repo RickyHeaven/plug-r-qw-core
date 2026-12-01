@@ -12,6 +12,6 @@
 <template>
 	<ShowReadMe />
 	<div style="height: 100%; display: flex">
-		<SideMenuPro :data="d" light />
+		<SideMenuPro :data="d" light iconfont-class="exampleIconfont" />
 	</div>
 </template>

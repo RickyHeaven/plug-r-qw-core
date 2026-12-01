@@ -23,7 +23,7 @@
 <template>
 	<header class="appHead" v-show="!store.fullScreen">
 		<svg class="icon brandR" aria-hidden="true">
-			<use xlink:href="#icon-letter-R"></use>
+			<use xlink:href="#icon-r-letter-R"></use>
 		</svg>
 
 		<Hello />

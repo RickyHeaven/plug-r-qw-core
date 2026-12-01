@@ -6,10 +6,18 @@
 	import SideMenuProGroup from './SideMenuProGroup.vue'
 
 	const router = useRouter()
-	const props = withDefaults(defineProps<{ data?: any[]; pathName?: string; fromIcoMenu?: boolean }>(), {
-		data: () => [],
-		pathName: ''
-	})
+	const props = withDefaults(
+		defineProps<{ data?: any[]; pathName?: string; fromIcoMenu?: boolean; iconfontClass?: string }>(),
+		{
+			data: () => [],
+			pathName: '',
+			iconfontClass: 'iconfont'
+		}
+	)
+
+	function icoCls(item: any) {
+		return item?.icon ? props.iconfontClass + ' ' + item.icon : 'iconfont-r icon-r-menu-default'
+	}
 
 	function getClass(item: any) {
 		let t = 'menuTxtR '
@@ -53,7 +61,7 @@
 					@click="handleClick($event, item)"
 					:style="{ paddingLeft: item.level * 20 + 'px' }"
 				>
-					<Icon class="menuIcoL" :custom="'iconfont ' + (item.icon || 'icon-r-menu-default')" />
+					<Icon class="menuIcoL" :custom="icoCls(item)" />
 					<span>{{ item?.name || '-- no name --' }}</span>
 					<Icon
 						:class="['dropIcoRX', { open: props.fromIcoMenu, fromIcoMenu: props.fromIcoMenu }]"

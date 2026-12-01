@@ -70,6 +70,9 @@ export default {
 		print: 'Print',
 		close: 'Close',
 		help: 'Help',
+		language: 'Language',
+		messages: 'Messages',
+		logout: 'Log out',
 		printGuide: {
 			1: 'Hover the mouse on the right border of the header column, after a drag icon appears. Drag to set the column width.',
 			2: 'Click "Table setting" to select the column to be printed. Click the "OK" button after selection.',

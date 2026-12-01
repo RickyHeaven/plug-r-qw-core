@@ -1,5 +1,7 @@
 export { default as FullPop } from './FullPop/FullPop.vue'
 export { default as HeaderBt } from './HeaderBt/HeaderBt.vue'
+export { default as HeaderR } from './HeaderR/HeaderR.vue'
+export type { MenuItemR, QuickEntryR, UserInfoR } from './HeaderR/types'
 export { default as Hello } from './Hello.vue'
 export { default as IconTxtBtn } from './IconTxtBtn/IconTxtBtn.vue'
 export { default as Page404 } from './Page404/Page404.vue'

@@ -286,7 +286,7 @@
 						t('r.all')
 					}}</Checkbox>
 					<div class="btnR" style="float: right; display: inline-block" @click="save">
-						<span class="iconfont icon-r-save"></span>
+						<span class="iconfont-r icon-r-save"></span>
 						<span>{{ t('r.save') }}</span>
 					</div>
 				</div>

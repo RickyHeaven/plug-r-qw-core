@@ -158,6 +158,14 @@ const router = createRouter({
 			}
 		},
 		{
+			path: '/headerR',
+			name: 'HeaderR',
+			component: () => import('@/views/HeaderREX.vue'),
+			meta: {
+				desc: '通用顶部导航'
+			}
+		},
+		{
 			path: '/iconTxtBtn',
 			name: 'IconTxtBtn',
 			component: () => import('@/views/IconTxtBtnEX.vue'),

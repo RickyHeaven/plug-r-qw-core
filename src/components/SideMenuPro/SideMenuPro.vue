@@ -8,7 +8,10 @@
 	import SideIcoMenu from './SideIcoMenu.vue'
 	import { setTimeout } from '../../utils/timer'
 
-	const props = withDefaults(defineProps<{ data?: any[]; light?: boolean }>(), { data: () => [] })
+	const props = withDefaults(defineProps<{ data?: any[]; light?: boolean; iconfontClass?: string }>(), {
+		data: () => [],
+		iconfontClass: 'iconfont'
+	})
 	const emit = defineEmits(['on-change'])
 	const route = useRoute()
 
@@ -16,7 +19,9 @@
 	const pathName = ref()
 	const menuProRef = ref()
 	const titleC = computed(() => (menuDisplay.value ? t('r.hideMenu') : t('r.showMenu')))
-	const typeIco = computed(() => (menuDisplay.value ? 'iconfont icon-r-menu-hide' : 'iconfont icon-r-menu-open'))
+	const typeIco = computed(() =>
+		menuDisplay.value ? 'iconfont-r icon-r-menu-hide' : 'iconfont-r icon-r-menu-open'
+	)
 
 	onBeforeMount(() => {
 		let t: string = localStorage.getItem('menuDisplayRPro') || ''
@@ -89,9 +94,15 @@
 <template>
 	<div ref="menuProRef" :class="['menuBoxRPro', 'cannotSelect', { light: light }]">
 		<div class="menuListR" v-show="menuDisplay">
-			<SideMenuTwoLevel :data="props.data" :pathName="pathName" />
+			<SideMenuTwoLevel :data="props.data" :pathName="pathName" :iconfontClass="props.iconfontClass" />
 		</div>
-		<sideIcoMenu class="icoMenuR" v-show="!menuDisplay" :data="data" :pathName="pathName" />
+		<sideIcoMenu
+			class="icoMenuR"
+			v-show="!menuDisplay"
+			:data="data"
+			:pathName="pathName"
+			:iconfontClass="props.iconfontClass"
+		/>
 		<Icon
 			:custom="typeIco"
 			:size="14"

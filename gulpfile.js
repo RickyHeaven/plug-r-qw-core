@@ -41,9 +41,8 @@ function lang(cb) {
 	cb()
 }
 
-function clean(cb) {
-	del(['plugRQw.min.css', './lab/fonts/'])
-	cb()
+function clean() {
+	return del(['./lib/plugRQw.min.css', './lib/fonts/'])
 }
 
 export function clean_temp(cb) {

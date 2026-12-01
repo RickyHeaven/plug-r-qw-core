@@ -7,7 +7,10 @@
 	import SideMenuGroup from './SideMenuGroup.vue'
 	import { setTimeout } from '../../utils/timer'
 
-	const props = withDefaults(defineProps<{ data?: any[]; light?: boolean }>(), { data: () => [] })
+	const props = withDefaults(defineProps<{ data?: any[]; light?: boolean; iconfontClass?: string }>(), {
+		data: () => [],
+		iconfontClass: 'iconfont'
+	})
 	const emit = defineEmits(['on-change'])
 	const route = useRoute()
 
@@ -63,7 +66,7 @@
 <template>
 	<div ref="menuRef" :class="['menuBoxRP', 'cannotSelect', { light: light }]">
 		<div class="menuListR" v-show="menuDisplay">
-			<side-menu-group :data="props.data" :pathName="pathName" />
+			<side-menu-group :data="props.data" :pathName="pathName" :iconfontClass="props.iconfontClass" />
 		</div>
 		<Icon
 			:type="typeIco"

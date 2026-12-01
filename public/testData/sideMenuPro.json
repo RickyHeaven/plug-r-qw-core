@@ -1,7 +1,7 @@
 [
   {
     "name": "面条",
-    "icon": "icon-tree2",
+    "icon": "icon-r-tree2",
     "level": 1,
     "path": "/noodles",
     "children": [
@@ -19,19 +19,19 @@
   },
   {
     "name": "稀饭",
-    "icon": "icon-css3",
+    "icon": "icon-r-css3",
     "level": 1,
     "path": "/conjee"
   },
   {
     "name": "馒头",
-    "icon": "icon-selectScrollMore",
+    "icon": "icon-r-selectScrollMore",
     "level": 1,
     "path": "/steamedBun"
   },
   {
     "name": "川菜",
-    "icon": "icon-formModal",
+    "icon": "icon-r-formModal",
     "level": 1,
     "path": "/sichuanCuisine",
     "children": [
