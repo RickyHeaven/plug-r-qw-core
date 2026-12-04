@@ -107,11 +107,11 @@
 
 ### 插槽
 
-- logo: 左侧 logo 区域，默认展示 iconfont 的 `icon-r-letter-R`（白色），传入后完全替换默认 logo（组件内不内置任何公司 logo），如：
+- logo: 左侧 logo 区域，默认展示 iconfont 的 `icon-r-letter-R`（白色），传入后完全替换默认 logo（组件内不内置任何公司 logo）。插槽内容从最左侧开始，距浏览器左边的距离完全由插槽内容自身的样式（如 `padding-left`、`margin-left`）控制，默认 logo 的 30px 左间距不会作用于插槽内容，如：
 
 ```$xslt
 <template #logo>
-    <img src="@/assets/logo.png" class="headerRLogo" />
+    <img src="@/assets/logo.png" class="myLogo" />
 </template>
 ```
 
@@ -132,13 +132,15 @@
 </template>
 ```
 
-- userMenu: 用户下拉面板中“退出登录”下方的自定义插槽，可放置任意个数的菜单项（如“修改密码”）。插槽内容建议使用 `headerRPopItem` 类，以自动获得与国际化面板一致的尺寸、悬浮底色与文字高亮；插槽有内容时面板不止一项，面板会自动切换为与国际化面板一致的交互样式（上下留内边距、选项悬浮有底色），如：
+- userMenu: 用户下拉面板中“退出登录”下方的自定义插槽，可放置任意个数的菜单项（如“修改密码”）。插槽内容的类名与样式完全由使用方决定；插槽有内容时面板不止一项，面板会自动切换为与国际化面板一致的交互样式（上下留内边距、选项悬浮有底色），如：
 
 ```$xslt
 <template #userMenu>
-    <div class="headerRPopItem" @click="onChangePwd">修改密码</div>
+    <div class="myPopItem" @click="onChangePwd">修改密码</div>
 </template>
 ```
+
+  若希望插槽项与内置面板项（如语言选项）样式完全一致，可自愿选用库内的 `headerRPopItem` 类（非必须），也可自行编写等效样式。
 
 ### 类型
 
