@@ -202,6 +202,7 @@ close: typeof close_4;
 disabled: boolean;
 width: number | string;
 labelWidth: number;
+uploadUrl: string;
 formData: Array<FormItem | FormItem[]>;
 btnLoading: boolean;
 hideCancelBt: boolean;
@@ -243,6 +244,7 @@ onLogout?: ((...args: any[]) => any) | undefined;
 "onLang-change"?: ((...args: any[]) => any) | undefined;
 }>, {
 menu: MenuItemR[];
+zIndex: number | string;
 systemName: string;
 user: UserInfoR;
 height: number | string;
@@ -375,6 +377,7 @@ trim: boolean;
 labelWidth: number;
 itemWidth: number;
 inline: boolean;
+uploadUrl: string;
 formData: Array<FormItem | FormItem[]>;
 formRules: Record<string, any>;
 showMessage: boolean;
@@ -408,6 +411,7 @@ disabled: boolean;
 width: string;
 labelWidth: number;
 itemWidth: number;
+uploadUrl: string;
 formData: Array<FormItem | FormItem[]>;
 contentWidth: string;
 btnLoading: boolean;
@@ -613,6 +617,7 @@ declare type __VLS_Props_22 = {
     btnLoading?: boolean;
     trim?: boolean;
     teamClass?: string;
+    uploadUrl?: string;
 };
 
 declare type __VLS_Props_23 = {
@@ -627,6 +632,7 @@ declare type __VLS_Props_23 = {
     cancelBtTxt?: string;
     btnLoading?: boolean;
     disabled?: boolean;
+    uploadUrl?: string;
 };
 
 declare type __VLS_Props_24 = {
@@ -648,6 +654,7 @@ declare type __VLS_Props_25 = {
     hideFooter?: boolean;
     btnLoading?: boolean;
     disabled?: boolean;
+    uploadUrl?: string;
 };
 
 declare type __VLS_Props_26 = {
@@ -725,6 +732,7 @@ declare type __VLS_Props_3 = {
     height?: number | string;
     bgColor?: string;
     textColor?: string;
+    zIndex?: number | string;
     showUser?: boolean;
     showLang?: boolean;
     showMsg?: boolean;

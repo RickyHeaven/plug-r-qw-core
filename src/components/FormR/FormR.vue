@@ -32,6 +32,7 @@
 			btnLoading?: boolean /*提交按钮显示loading*/
 			trim?: boolean /*是否去除提交数据中的字符串首尾空格*/
 			teamClass?: string /*分组表单-组容器class*/
+			uploadUrl?: string /*上传文件的服务器接口地址，表单项未配置url时作为默认值*/
 		}>(),
 		{
 			formData: () => [],
@@ -47,7 +48,8 @@
 			disabled: false,
 			btnLoading: false,
 			trim: true,
-			teamClass: 'formTeamBox'
+			teamClass: 'formTeamBox',
+			uploadUrl: ''
 		}
 	)
 	const formGroupXRef = ref<any>(null)
@@ -64,8 +66,9 @@
 	let hiddenKeys: string[] = []
 	const showLoading = ref(false)
 	const formReRenderKey = ref<number>(Math.random() * 100000000 + 1000) /*刷新表单*/
-	/*上传组件的文件上传地址，远程上传（直接上传到服务器）时，如果没设置，则用该地址*/
-	const uploadUrl = window?.g?.mgrURL ? window.g.mgrURL + '/web/v1/fsc/file' : '/file'
+	/*上传组件的文件上传地址，远程上传（直接上传到服务器）时：表单项配置了url时用表单项的url，
+	未配置时用组件的uploadUrl属性，都未设置时用window.g.mgrURL拼接的默认地址*/
+	const uploadUrl = computed(() => props.uploadUrl || (window?.g?.mgrURL ? window.g.mgrURL + '/web/v1/fsc/file' : '/file'))
 	let debounceCount = false
 
 	const formTeam = computed<boolean>(() => Array.isArray(props.formData.length ? props.formData[0] : false))

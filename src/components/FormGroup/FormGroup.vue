@@ -23,6 +23,7 @@
 			cancelBtTxt?: string
 			btnLoading?: boolean
 			disabled?: boolean /*组件禁用（只展示信息）*/
+			uploadUrl?: string /*上传文件的服务器接口地址，表单项未配置url时作为默认值*/
 		}>(),
 		{
 			formData: () => [],
@@ -33,7 +34,8 @@
 			showOkBt: true,
 			showCancelBt: true,
 			btnLoading: false,
-			disabled: false
+			disabled: false,
+			uploadUrl: ''
 		}
 	)
 
@@ -174,6 +176,7 @@
 			:item-width="props.itemWidth"
 			:btnLoading="props.btnLoading"
 			:disabled="props.disabled"
+			:upload-url="props.uploadUrl"
 			@on-submit="onSubmit"
 		>
 			<template #[item.slotName]="{ valGroup }" v-for="item in formDataC">

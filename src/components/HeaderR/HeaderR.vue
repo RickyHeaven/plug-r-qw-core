@@ -20,6 +20,7 @@
 			height?: number | string /*顶部高度*/
 			bgColor?: string /*导航栏纯色背景，传入后不再使用默认渐变背景，仅需简单换色时使用*/
 			textColor?: string /*顶栏文字与图标颜色，浅色背景下需改为深色，默认白色*/
+			zIndex?: number | string /*顶栏层级，用于调整组件及其弹出面板的叠放顺序，避免被其他元素遮蔽或点击穿透*/
 			showUser?: boolean /*是否展示用户信息与下拉，免登录或纯展示场景可关闭*/
 			showLang?: boolean /*是否展示国际化切换，宿主可用语言少于两种时自动隐藏*/
 			showMsg?: boolean /*是否展示消息入口*/
@@ -38,6 +39,7 @@
 			height: 64,
 			bgColor: '',
 			textColor: '#fff',
+			zIndex: 100,
 			showUser: true,
 			showLang: true,
 			showMsg: false,
@@ -365,9 +367,11 @@
 </script>
 
 <template>
-	<div class="headerR" ref="headerRoot" :style="{ height: heightStyle, color: props.textColor }">
+	<div class="headerR" ref="headerRoot" :style="{ height: heightStyle, color: props.textColor, zIndex: props.zIndex }">
 		<slot name="background">
-			<div class="headerRBg" :style="bgStyle"></div>
+			<div class="headerRBg" :class="{ headerRBgSolid: !!props.bgColor }" :style="bgStyle">
+				<span v-if="!props.bgColor" class="headerRBgSheen"></span>
+			</div>
 		</slot>
 
 		<div class="headerRBody" ref="bodyRef">
