@@ -62,9 +62,25 @@
 				</div>
 			</template>
 		</HeaderR>
+		<div class="headerRDemoNarrow">
+			<HeaderR
+				system-name="窄容器折叠菜单"
+				:menu="menu"
+				:user="user"
+				:show-lang="false"
+				@menu-click="onMenuClick"
+			/>
+		</div>
 	</div>
 </template>
 <style lang="less" scoped>
+	/* 用窄容器演示菜单放不下时自动折叠到工具栏下拉入口 */
+	.headerRDemoNarrow {
+		margin-top: 30px;
+		width: 480px;
+		border: 1px dashed #dcdee2;
+	}
+
 	.headerBg {
 		position: absolute;
 		left: 0;
